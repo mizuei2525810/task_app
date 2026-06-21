@@ -1,0 +1,27 @@
+h1 {
+    color: black;
+}
+
+h2 {
+    color: black;
+}
+
+form {
+    margin-bottom: 30px;
+}
+
+input, button {
+    margin: 5px;
+    padding: 5px 10px;
+}
+
+ul li {
+    margin: 10px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: beige;
+    margin: 20px;
+    padding: 0;
+}

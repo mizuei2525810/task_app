@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<html lang="ja">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+    <title>ToDo_List</title>
+</head>
+<body>
+
+<h1>カレンダーToDoリスト</h1>
+<hr>
+
+<!--タスク追加フォーム-->
+<form method="post">
+    <label for="date">日付の設定:</label>
+    <input type="date" id="date" name="date" required>
+    <label for="task">タスクの入力:</label>
+    <input type="text" id="task" name="task" required>
+    <button type="submit">追加</button>
+</form>
+
+<!--タスク一覧表示-->
+<h2>☆タスク一覧</h2>
+<ul>
+    {% for date,task_list in tasks.items() %}
+        <li>
+            <strong>{{ date }}</strong>
+            <ul>
+                {% for task in task_list %}
+                    <li>{{ task }}</li>
+                {% endfor %}
+            </ul>
+        </li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
